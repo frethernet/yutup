@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ютуп</string>
+    <string name="playback_running">Видео играет в фоне</string>
+    <string name="notif_channel_playback">Воспроизведение</string>
+    <string name="notif_channel_playback_desc">Показывает уведомление, пока приложение играет в фоне</string>
+</resources>
